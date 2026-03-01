@@ -11,8 +11,8 @@ rust-version = "1.92.0"
 version = "0.1.2"
 
 [dependencies]
-anyhow = { version = "1.0.100" }
-clap = { version = "4.5.53", default-features = false, features = [
+anyhow = { version = "1.0.102" }
+clap = { version = "4.5.60", default-features = false, features = [
     "error-context",
     "help",
     "std",
@@ -20,7 +20,7 @@ clap = { version = "4.5.53", default-features = false, features = [
     "usage",
     "wrap_help",
 ] }
-clap_derive = "4.5.49"
+clap_derive = "4.5.55"
 modular-bitfield = "0.13.1"
 nix = { version = "0.30.1", features = ["poll", "term"] }
 pastey = "0.2.1"
